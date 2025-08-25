@@ -7,6 +7,7 @@ export const NavStyle = styled.nav`
     width: 100%;
     background-color: #f9f9f9;
     height: 84px;
+    z-index: 100;
     ul {
         display: flex;
         gap: 4px;

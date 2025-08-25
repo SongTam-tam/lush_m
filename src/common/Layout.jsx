@@ -9,8 +9,9 @@ const Layout = () => {
             <Header />
             <main>
                 <Outlet />
+                <NavBar />
             </main>
-            <NavBar />
+
             <Footer />
         </div>
     );
